@@ -1,5 +1,5 @@
 
-# 🌐 Web Development Assignment
+# 🌐 Web Technology Assignment
 
 ## 1. Introduction
 
@@ -36,4 +36,4 @@ This assignment helped demonstrate the practical application of HTML, CSS, and J
 - **Name:** Rejina Karki
 - **Program:** B.Sc. CSIT
 - **College:** Padmakanya Multiple Campus
-- **Subject:** WebTechnology
+- **Subject:** Web Technology
