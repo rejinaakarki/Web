@@ -1,0 +1,33 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    margin-top: 100px;
+    background-color : beige;
+}
+
+input, select, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    cursor: pointer;
+    background-color: rgb(171, 171, 203);
+    color:black;
+    border: none;
+
+}
+#operation{
+    background-color:azure;
+    
+
+}
+#num1,#num2{
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+}
+#result{
+    margin-top: 10px;
+}
+
