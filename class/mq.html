@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Media Query Demo</title>
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <style>
+            #submit_btn {
+                background-color: rgb(211, 186, 186);
+                color: rgb(222, 235, 235);
+            }
+            @media (max-width:780px)
+            {
+                #submit_btn {
+                    background-color: blanchedalmond;
+                    padding: 20px;
+                    color: black;
+                    display: block; 
+                    width: 100%;
+                }
+                #tittle {
+                    font-size: 30px;
+                    font-weight: bold;
+                    color: brown;
+                    display: block;
+
+
+                }
+                #iphone_img {
+                    width: 50%;
+               
+                }
+            }
+        </style>
+
+    </head>
+    <body>
+        <input type="button" name="submit_btn" id="submit_btn" value="Click here">
+        <span id="tittle">
+            Hello! :) !
+        </span>
+        <img src="images/iPhone-18-Pro-Max-silver.png" alt="iphone" id="iphone_img">
+    </body>
+</html>

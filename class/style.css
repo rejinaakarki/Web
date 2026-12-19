@@ -1,0 +1,222 @@
+ #nav_bar
+            {
+                background-color: rgb(224, 183, 236);
+             
+            }
+              #nav_bar a
+            {
+                color: rgb(228, 20, 20);
+                margin-left: 50px;
+                text-decoration-line: none;
+             
+            }
+            #nav_bar a:hover {
+                background-color: beige;
+                color: rgb(243, 171, 207);
+            }
+            #slider
+            {
+                width: 100%;
+                height: 200px;
+                background-color: rgb(230, 172, 206);
+                display: flex;
+            }
+            #slider_left {
+    width: 60%;
+    background-color: rgb(235, 126, 126) ;
+}
+#slider_left img {
+    width:100%;
+    height: 100%;
+
+    background-color: beige;
+}
+     #slider_right{
+    width: 40%;
+    background-color: rgb(231, 198, 198) ;
+}
+
+#slider_right_top {
+      width: 100%;
+                height: 50%;
+    background-color: rgb(11, 153, 201);
+}
+.product .add_to_cart {
+    background-color: azure;
+    color: aqua;
+    padding: 5px;
+    cursor:pointer;
+    border: 1px solid blue;
+    border-radius: 10px;
+}
+.add_to_cart:hover {
+    background-color: black;
+   
+}
+
+#slider_right_bottom {
+       width: 100%;
+                height: 50%;
+    background-color: rgb(204, 174, 174);
+}
+   
+.product {
+    height: auto;
+    width: 120px;
+    border: 2px solid rgb(247, 131, 127);
+    background-color: rgb(251, 252, 191);
+    margin-top: 10px;
+    margin-left: 10px;
+    padding: 25px;
+   
+
+    
+}
+.product img{
+    width: 75px;
+    height: 110px;
+}
+.product span {
+    display: inline-block;
+}
+
+
+.container {
+    width: 100%;
+    min-height: 200px;
+    background-color: rgb(191, 224, 235);
+    display: flex;
+}
+
+footer {
+    width: 100%;
+    height: 150px;
+    background-color: beige;
+    text-align: center;
+}
+
+
+#login_form, #register_form {
+    height: auto;
+    width: 450px;
+    padding: 12px;
+    margin-top: 20%;
+    margin-left: 10%;
+    border: 2px solid #ddd;
+    border-radius: 20px;
+    background-color: #b3a7f8;
+    box-shadow: 10px 10px 10px rgb(27, 19, 19);
+
+}
+#login_form_input, #register_form input {
+    margin-top: 10px;
+    padding: 7px;
+}
+#register_form label{
+    display: inline-block;
+    width: 75px
+}
+
+
+.profile {
+    background-color: antiquewhite;
+    height: 500px;
+    display: flex;
+    width: 100%;
+}
+
+/* Both panels */
+.profile .left_panel,
+.profile .right_panel {
+    width: 50%;
+    height: 500px;
+    box-sizing: border-box;
+}
+
+/* Left panel */
+.profile .left_panel {
+    background-color: rgb(105, 164, 216);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Profile picture */
+#profile_pic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+  
+}
+
+/* Right panel */
+.profile .right_panel {
+    background-color: rgb(206, 243, 231);
+    padding: 10px 25px;
+}
+
+/* Form */
+#updated_profile_form {
+    padding: 0;
+}
+
+/* Form rows */
+#updated_profile_form div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding:5px;
+    
+}
+
+/* Labels */
+#updated_profile_form label {
+    width: 150px;
+    display: inline-block;
+    background-color: rgb(228, 186, 130);
+    padding: 15px;
+    
+}
+
+/* Inputs */
+#updated_profile_form input {
+    margin-top: 0;
+    padding: 15px;
+   
+    width: 200px;
+}
+
+  @media (max-width:780px)
+            { #login_form, #register_form {
+                background-color: aquamarine;
+                margin-left: 10%;
+ 
+        }
+         #nav_bar
+            {
+                background-color: rgb(224, 183, 236);
+                padding: 15px;
+                color: black;
+             
+            }
+        }
+          @media (max-width:550px)
+            { #login_form, #register_form {
+                background-color: aquamarine;
+                width: 100%;
+ 
+        }
+         #nav_bar
+            {
+                background-color: rgb(224, 183, 236);
+                padding: 15px;
+                color: black;
+             
+            }
+            #login_form_input, #register_form input {
+    width: 100%;
+
+        }
+    }

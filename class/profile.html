@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+
+    <div id="nav_bar">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact us</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register Here</a>
+
+    </div>
+   
+<div class="profile">
+
+    <div class="left_panel">
+        <img src="images/pic.jpg" alt="profile_pic" id="profile_pic">
+
+        <input type="file" id="choose_profile_pic">
+    </div>
+
+    <div class="right_panel">
+        <form action="updatedprofile.php" id="updated_profile_form" method="post">
+
+            <div>
+                <label>Firstname</label>
+                <input type="text" id="f_name" name="f_name">
+            </div>
+
+            <div>
+                <label>Lastname</label>
+                <input type="text" id="l_name" name="l_name">
+            </div>
+
+            <div>
+                <label>Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+        </form>
+    </div>
+
+</div>
+
+
+    </div>
+    </body>
+</html>
